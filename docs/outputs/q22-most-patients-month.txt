@@ -1,9 +1,0 @@
-mysql> CALL GetDoctorWithMostPatientsByMonth(2026, 8);
-+-----------+----------------+-----------------+
-| doctor_id | doctor_name    | unique_patients |
-+-----------+----------------+-----------------+
-|         1 | Dr. Priya Shah |              18 |
-+-----------+----------------+-----------------+
-1 row in set (0.01 sec)
-
-Query OK, 0 rows affected (0.01 sec)
