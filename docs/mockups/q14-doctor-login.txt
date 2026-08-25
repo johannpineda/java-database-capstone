@@ -1,0 +1,17 @@
+SMART CLINIC MANAGEMENT SYSTEM
+DOCTOR PORTAL - LOGIN
++------------------------------------------------------+
+| Smart Clinic                                        |
+|------------------------------------------------------|
+|                  DOCTOR LOGIN                        |
+|                                                      |
+| Email                                                |
+| [ dr.shah@smartclinic.com______________________ ]    |
+|                                                      |
+| Password                                             |
+| [ ********_____________________________________ ]    |
+|                                                      |
+|                [   SIGN IN   ]                       |
+|                                                      |
+| Access appointments and prescriptions                |
++------------------------------------------------------+

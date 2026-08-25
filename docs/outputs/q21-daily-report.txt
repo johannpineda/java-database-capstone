@@ -1,0 +1,11 @@
+mysql> CALL GetDailyAppointmentReportByDoctor('2026-08-26');
++-----------+-----------------+--------------------+
+| doctor_id | doctor_name     | total_appointments |
++-----------+-----------------+--------------------+
+|         1 | Dr. Priya Shah  |                  3 |
+|         2 | Dr. Omar Chen   |                  2 |
+|         3 | Dr. Elena Rossi |                  1 |
++-----------+-----------------+--------------------+
+3 rows in set (0.01 sec)
+
+Query OK, 0 rows affected (0.01 sec)

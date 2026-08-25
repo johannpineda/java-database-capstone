@@ -1,0 +1,24 @@
+$ curl -s "http://localhost:8080/api/doctors?speciality=Cardiology"
+
+{
+  "success": true,
+  "message": "Doctors retrieved",
+  "data": [
+    {
+      "id": 1,
+      "name": "Dr. Priya Shah",
+      "email": "dr.shah@smartclinic.com",
+      "speciality": "Cardiology",
+      "availableTimes": ["09:00", "10:00", "11:30", "14:00"]
+    }
+  ]
+}
+
+$ curl -s "http://localhost:8080/api/doctors/1/availability?date=2026-08-27" \
+  -H "Authorization: Bearer <VALID_PATIENT_JWT>"
+
+{
+  "success": true,
+  "message": "Availability retrieved",
+  "data": ["09:00", "10:00", "11:30"]
+}

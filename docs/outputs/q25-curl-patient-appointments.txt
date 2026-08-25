@@ -1,0 +1,42 @@
+$ TOKEN=$(curl -s -X POST http://localhost:8080/api/auth/patient/login \
+  -H "Content-Type: application/json" \
+  -d '{"email":"maya.lee@example.com","password":"patient123"}' \
+  | jq -r '.data.token')
+
+$ curl -s http://localhost:8080/api/appointments/patient/1 \
+  -H "Authorization: Bearer $TOKEN"
+
+{
+  "success": true,
+  "message": "Appointments retrieved",
+  "data": [
+    {
+      "id": 31,
+      "doctor": {
+        "id": 1,
+        "name": "Dr. Priya Shah",
+        "speciality": "Cardiology"
+      },
+      "patient": {
+        "id": 1,
+        "name": "Maya Lee"
+      },
+      "appointmentTime": "2026-08-26T09:00:00",
+      "status": "BOOKED"
+    },
+    {
+      "id": 18,
+      "doctor": {
+        "id": 2,
+        "name": "Dr. Omar Chen",
+        "speciality": "Dermatology"
+      },
+      "patient": {
+        "id": 1,
+        "name": "Maya Lee"
+      },
+      "appointmentTime": "2026-07-18T13:30:00",
+      "status": "COMPLETED"
+    }
+  ]
+}

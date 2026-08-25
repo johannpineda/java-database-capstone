@@ -1,0 +1,19 @@
+SMART CLINIC MANAGEMENT SYSTEM
+ADMIN PORTAL - ADD DOCTOR
++------------------------------------------------------------------+
+| Dashboard | Doctors | Patients | Reports | Logout                 |
+|------------------------------------------------------------------|
+| ADD NEW DOCTOR                                                   |
+|                                                                  |
+| Name:       [ Dr. Priya Shah____________________________ ]        |
+| Email:      [ dr.shah@smartclinic.com___________________ ]        |
+| Speciality: [ Cardiology_______________________________ ]        |
+| Password:   [ ********_________________________________ ]        |
+|                                                                  |
+| Available Times                                                  |
+| [x] 09:00   [x] 10:00   [x] 11:30   [x] 14:00   [ ] 16:00      |
+|                                                                  |
+|                    [ ADD DOCTOR ]                                 |
+|                                                                  |
+| SUCCESS: Doctor Dr. Priya Shah added successfully.               |
++------------------------------------------------------------------+

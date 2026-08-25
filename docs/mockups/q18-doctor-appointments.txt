@@ -1,0 +1,16 @@
+SMART CLINIC MANAGEMENT SYSTEM
+DOCTOR PORTAL - MY APPOINTMENTS
++--------------------------------------------------------------------------------+
+| Dashboard | My Appointments | Availability | Prescriptions | Logout            |
+|--------------------------------------------------------------------------------|
+| ALL PATIENT APPOINTMENTS                                                       |
+|                                                                                |
+| ID | Date/Time           | Patient       | Phone         | Status               |
+|----+---------------------+---------------+---------------+----------------------|
+| 31 | 2026-08-26 09:00    | Maya Lee      | 555-0101      | BOOKED               |
+| 32 | 2026-08-26 10:00    | Liam Patel    | 555-0102      | BOOKED               |
+| 35 | 2026-08-26 11:30    | Sofia Brown   | 555-0103      | BOOKED               |
+| 41 | 2026-08-27 14:00    | Noah Wilson   | 555-0104      | BOOKED               |
+|                                                                                |
+| Total appointments: 4                                                         |
++--------------------------------------------------------------------------------+

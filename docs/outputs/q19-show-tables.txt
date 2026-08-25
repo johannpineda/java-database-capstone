@@ -1,0 +1,12 @@
+mysql> SHOW TABLES;
++--------------------------------+
+| Tables_in_smart_clinic         |
++--------------------------------+
+| admins                         |
+| appointments                   |
+| doctor_available_times         |
+| doctors                        |
+| patients                       |
+| prescriptions                  |
++--------------------------------+
+6 rows in set (0.00 sec)
